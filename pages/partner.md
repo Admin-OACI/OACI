@@ -26,7 +26,7 @@ Full OACI Platform access for all national agencies
 partner.types.ministryGovernment.benefit2
 Technical assistance and capacity-building missions
 Cross-border surveillance and data-sharing protocols
-EXPRESS INTEREST
+EXPLORE PARTNERSHIPS
 PARTNERSHIP PATHWAY
 Laboratory & Research Partners
 
@@ -36,7 +36,7 @@ Collaborative platform to coordinate proficiency testing and quality assurance a
 Shared workspace for harmonising SOPs, methods, and diagnostic protocols
 Coordinated training and certification pathways to build laboratory capacity
 Peer network for cross-border methods exchange and best practice sharing
-EXPRESS INTEREST
+EXPLORE PARTNERSHIPS
 PARTNERSHIP PATHWAY
 Development & Multilateral Partners
 
@@ -46,7 +46,7 @@ Co-design rights on new OACI Platform modules
 Quarterly strategic briefings and impact dashboards
 Alignment of investments with AU Member State priorities
 Shared monitoring, evaluation, and learning framework
-EXPRESS INTEREST
+EXPLORE PARTNERSHIPS
 PARTNERSHIP PATHWAY
 Funding & Philanthropic Partners
 
@@ -56,7 +56,7 @@ Real-time impact dashboards and transparent reporting
 Named recognition across OACI communications
 Ability to direct funding toward specific solutions or regions
 Annual impact report co-branded with your organisation
-EXPRESS INTEREST
+EXPLORE PARTNERSHIPS
 PARTNERSHIP PATHWAY
 Technology & Innovation Partners
 
@@ -66,7 +66,7 @@ API integration with the OACI Platform at continent scale
 Access to OACI's user base across 55 member states
 Full IP retention for your technology
 Co-marketing and joint conference presence
-EXPRESS INTEREST
+EXPLORE PARTNERSHIPS
 PARTNERSHIP PATHWAY
 Implementation & Field Partners
 
@@ -76,13 +76,16 @@ Mobile-ready, offline-capable data collection tools
 Direct integration with national One Health dashboards
 Training and certification for community health workers
 Input into the OACI Platform roadmap and feature prioritisation
-EXPRESS INTEREST
+EXPLORE PARTNERSHIPS
 PARTNERSHIP PATHWAY
-GlobalGiving
+Support OACI's Work
 Learn More
-DONATE VIA GLOBALGIVING
-GLOBALGIVING
-DONATE VIA GLOBALGIVING
+SUPPORT OACI
+SUPPORT OACI'S WORK
+SUPPORT OACI
+
+WAYS TO GIVE, ONCE ONLINE GIVING OPENS:
+
 One-time donations
 
 Support a specific initiative with a single contribution
@@ -99,10 +102,10 @@ Foundation grants
 
 Direct institutional funding toward priority One Health outcomes
 
-Every heart, every nation —
+Every heart, every nation,
 saving lives across Africa
 
-Through our partnership with GlobalGiving, individuals, companies, and foundations worldwide help sustain this proven infrastructure. Your contribution doesn't fund isolated programmes. It powers the operational layer that finally connects AU strategies, Africa CDC, and global health guidance into unified action across the continent.
+Individuals, companies and foundations worldwide will soon be able to give online to help sustain this proven infrastructure. Your contribution doesn't fund isolated programmes. It sustains the operational layer built to connect African Union strategies, Africa CDC and global health guidance into unified action across the continent.
 
 Ready to partner with OACI?
 
@@ -119,4 +122,4 @@ EXPLORE PARTNERSHIP OPPORTUNITIES
 - images/partner/b8eebdc2c35ae04fdb8c9c5e1471f838.webp | Philanthropic impact visualization with community data
 - images/partner/917070c3-9f3f-40ac-9489-45eea2afed5e_compressed_IT_Partnerships_updated.webp | African professionals presenting the OACI Platform Architecture on a large whiteboard showing Partner Applications, API Gateway, Data Services, Integration Layer, and Security Layer connected to OACI cloud infrastructure, with team members viewing live platform dashboards on laptops and smartphones — illustrating Technology and Innovation Partnership for secure, scalable, and interoperable digital health systems across Africa
 - images/partner/515b4ed5a4e630dcec2e4ee5ab8e5e70.webp | Community health workers conducting field surveillance in rural Africa
-- images/partner/57fddb10-ddcd-41b7-a889-8b829a6bad09_compressed_Global-Giving-English-Version.webp | Diverse group of African and international supporters standing together holding signs for OACI, Health for All, Stronger Together, and Invest in Africa's Health — representing global giving and community partnership
+- images/partner/57fddb10-ddcd-41b7-a889-8b829a6bad09_compressed_Global-Giving-English-Version.webp | Diverse group of African and international supporters standing together holding signs for OACI, Health for All, Stronger Together, and Invest in Africa's Health, representing community partnership
